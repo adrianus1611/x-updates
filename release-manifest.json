@@ -2,11 +2,11 @@
   "payload": {
     "schema": 1,
     "product": "X",
-    "version": "1.0.15",
-    "archive_url": "https://github.com/adrianus1611/x-updates/releases/download/v1.0.15/X-Update-1.0.15.zip",
-    "sha256": "5cbf933a1a179c104344dc9ded5096b42a76562724a8e33cf0131730d5c6ba60",
-    "size": 2568669,
+    "version": "1.0.20",
+    "archive_url": "https://github.com/adrianus1611/x-updates/releases/download/v1.0.20/X-Update-1.0.20.zip",
+    "sha256": "b2e1de00f4f2c9c44632ee5dd8608a6b42a8aaf60559ddaa16e7c35f3bbbeeb3",
+    "size": 1835698,
     "notes": "Perbaikan dan peningkatan X"
   },
-  "signature": "sBPAtQwVJXeX6_dDUSpJcfiJEz7q5yibKlcemJxPnJifyF4pk-VWJC9ONPEAs_ZERi5bc5tdnZFl9ynQR95TCw"
+  "signature": "hTdf5Jnln7H9ECpoxRSunaEWFG8rs2tDdUQOuWVDtTGoq4I_siy-GBQdMoGlkHy3pE445LHkNBn0nqz_zIR6DA"
 }
